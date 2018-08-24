@@ -1,0 +1,1 @@
+This project is anticipated to be a python machine learning project addressing a DevOps monitoring issue.  Python coding standard for the project [Python Coding Standard Proposal](https://www.python.org/dev/peps/pep-0008/)
